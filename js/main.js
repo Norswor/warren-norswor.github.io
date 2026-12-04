@@ -9,7 +9,7 @@
       skip: 'Skip to content',
       'nav.about': 'About', 'nav.projects': 'Projects', 'nav.vision': 'Vision', 'nav.journey': 'Journey', 'nav.contact': 'Contact',
       'hero.eyebrow': "Founder of Norswor · Building with AI",
-      'hero.title': 'Ideas become reality.',
+      'hero.t1': 'Ideas become', 'hero.t2': 'reality.',
       'hero.lead': "I'm Warren Norswor. I use AI to turn ideas into real products, one step at a time.",
       'hero.cta1': 'Explore projects', 'hero.cta2': 'Get in touch',
       'about.label': 'About me', 'about.title': "Turning ideas into real things.",
@@ -20,10 +20,10 @@
       'about.s1': "Products", 'about.s2': 'Founder-led', 'about.s3': 'Curiosity',
       'projects.label': 'Projects', 'projects.title': "Things I'm building.",
       'card.visit': 'Visit',
-      'p1.tag': "Parent brand", 'p1.desc': "The brand that brings all my products together.",
-      'p2.tag': 'Digital product', 'p2.desc': "A product designed to be simple and easy to use.",
-      'p4.tag': 'Point-of-sale system', 'p4.desc': "A point-of-sale system for selling quickly and simply.",
-      'p3.tag': 'Tools for merchants', 'p3.desc': "The merchant side of Zoky — tools to help businesses reach customers.",
+      'p1.tag': "Technology ecosystem", 'p1.desc': "A technology ecosystem focused on developing digital products, innovation and AI, turning ideas into technology that works in the real world and benefits people around the globe.",
+      'p2.tag': "Online food ordering platform", 'p2.desc': "An online food-ordering platform that connects customers, restaurants and delivery services. It makes ordering faster and more convenient, and gives restaurants the chance to reach more customers.",
+      'p4.tag': "POS & business management", 'p4.desc': "A point-of-sale and business management system that helps shops manage products, sales, payments and stock more easily. Designed for many kinds of business, from small shops to more complex operations.",
+      'p3.tag': "Restaurant management system", 'p3.desc': "A store-management system for restaurants on the Zoky platform. It helps manage orders, menus and store status, and track sales, through a system designed to be easy to use.",
       'vision.label': 'Vision', 'vision.quote': 'A world where anyone with an idea has the tools to make it real.',
       'v1.t': 'Simplicity', 'v1.d': 'Remove the unnecessary. The best products feel obvious.',
       'v2.t': 'Craft', 'v2.d': 'Details matter. Quality is built in, never added later.',
@@ -31,9 +31,9 @@
       'journey.label': 'Journey', 'journey.title': 'From idea to impact.',
       'j1.t': 'Curiosity', 'j1.d': "Curiosity about technology, AI and how ideas become products.",
       'j2.t': 'Starting Norswor', 'j2.d': "Started building one brand to bring my products together.",
-      'j3.t': 'Zoky', 'j3.d': "Building a product that puts a simple experience first.",
-      'j4.t': 'Zoky Merchant', 'j4.d': 'Extending Zoky to merchants with tools built for their business.',
-      'j5.t': 'Posel POS', 'j5.d': 'Bringing simple, reliable point-of-sale to businesses.',
+      'j3.t': 'Zoky', 'j3.d': "Building an online food-ordering platform that connects customers, restaurants and delivery.",
+      'j4.t': 'Zoky Merchant', 'j4.d': "Extending Zoky with a store-management system for restaurants.",
+      'j5.t': 'Posel POS', 'j5.d': "Building a point-of-sale and business management system for shops.",
       'j6.t': "What's next", 'j6.d': 'Keep building, keep learning — and turn the next idea into reality.',
       'contact.label': 'Contact', 'contact.title': "Have an idea? Let's talk.",
       'contact.lead': "Open to collaborations and conversations.",
@@ -43,7 +43,7 @@
       skip: 'ข้ามไปยังเนื้อหา',
       'nav.about': 'เกี่ยวกับ', 'nav.projects': 'โปรเจกต์', 'nav.vision': 'วิสัยทัศน์', 'nav.journey': 'เส้นทาง', 'nav.contact': 'ติดต่อ',
       'hero.eyebrow': "ผู้ก่อตั้ง Norswor · สร้างผลงานด้วย AI",
-      'hero.title': 'ไอเดียกลายเป็นจริง',
+      'hero.t1': 'ไอเดีย', 'hero.t2': 'กลายเป็นจริง',
       'hero.lead': "ผม Warren Norswor ผมใช้ AI เปลี่ยนไอเดียให้เป็นผลิตภัณฑ์จริง ทีละก้าว",
       'hero.cta1': 'ดูโปรเจกต์', 'hero.cta2': 'ติดต่อผม',
       'about.label': 'เกี่ยวกับผม', 'about.title': "ลงมือทำให้ไอเดียกลายเป็นของจริง",
@@ -54,10 +54,10 @@
       'about.s1': "ผลิตภัณฑ์", 'about.s2': 'นำโดยผู้ก่อตั้ง', 'about.s3': 'ความอยากรู้อยากเห็น',
       'projects.label': 'โปรเจกต์', 'projects.title': 'สิ่งที่ผมกำลังสร้าง',
       'card.visit': 'เปิดเว็บ',
-      'p1.tag': "แบรนด์หลัก", 'p1.desc': "แบรนด์ที่รวมผลิตภัณฑ์ทั้งหมดของผมไว้ด้วยกัน",
-      'p2.tag': 'ผลิตภัณฑ์ดิจิทัล', 'p2.desc': "ผลิตภัณฑ์ที่ออกแบบให้เรียบง่ายและใช้งานง่าย",
-      'p4.tag': 'ระบบขายหน้าร้าน (POS)', 'p4.desc': "ระบบขายหน้าร้านที่ช่วยให้ขายได้รวดเร็วและง่าย",
-      'p3.tag': 'เครื่องมือสำหรับร้านค้า', 'p3.desc': "ฝั่งร้านค้าของ Zoky — เครื่องมือที่ช่วยให้ธุรกิจเข้าถึงลูกค้า",
+      'p1.tag': "ระบบนิเวศเทคโนโลยี", 'p1.desc': "ระบบนิเวศเทคโนโลยีที่มุ่งพัฒนาผลิตภัณฑ์ดิจิทัล นวัตกรรม และ AI เพื่อเปลี่ยนแนวคิดให้กลายเป็นเทคโนโลยีที่ใช้งานได้จริง และสร้างประโยชน์ให้กับผู้คนทั่วโลก",
+      'p2.tag': "แพลตฟอร์มสั่งอาหารออนไลน์", 'p2.desc': "แพลตฟอร์มสั่งอาหารออนไลน์ที่เชื่อมต่อลูกค้า ร้านอาหาร และบริการจัดส่งเข้าด้วยกัน ช่วยให้การสั่งอาหารสะดวกและรวดเร็วยิ่งขึ้น พร้อมเปิดโอกาสให้ร้านอาหารเข้าถึงลูกค้าได้มากขึ้น",
+      'p4.tag': "ระบบขายหน้าร้านและบริหารธุรกิจ", 'p4.desc': "ระบบขายหน้าร้านและบริหารจัดการธุรกิจ ที่มุ่งช่วยให้ร้านค้าจัดการสินค้า การขาย การชำระเงิน และสต็อกสินค้าได้ง่ายขึ้น ออกแบบมาเพื่อรองรับธุรกิจหลากหลายประเภท ตั้งแต่ร้านค้าขนาดเล็กไปจนถึงธุรกิจที่มีการจัดการซับซ้อน",
+      'p3.tag': "ระบบจัดการร้านอาหาร", 'p3.desc': "ระบบจัดการร้านค้าสำหรับร้านอาหารที่เข้าร่วมแพลตฟอร์ม Zoky ช่วยให้ร้านค้าจัดการคำสั่งซื้อ เมนูอาหาร สถานะร้านค้า และติดตามยอดขายได้อย่างสะดวก ผ่านระบบที่ออกแบบให้ใช้งานง่าย",
       'vision.label': 'วิสัยทัศน์', 'vision.quote': 'โลกที่ทุกคนที่มีไอเดียมีเครื่องมือที่จะทำให้มันเป็นจริงได้',
       'v1.t': 'ความเรียบง่าย', 'v1.d': 'ตัดสิ่งที่ไม่จำเป็นออก ผลิตภัณฑ์ที่ดีที่สุดให้ความรู้สึกเป็นธรรมชาติ',
       'v2.t': 'ความประณีต', 'v2.d': 'รายละเอียดสำคัญ คุณภาพต้องอยู่ในตัวผลงานตั้งแต่ต้น',
@@ -65,9 +65,9 @@
       'journey.label': 'เส้นทาง', 'journey.title': 'จากไอเดียสู่ผลลัพธ์',
       'j1.t': 'ความอยากรู้', 'j1.d': "ความอยากรู้เรื่องเทคโนโลยี AI และวิธีที่ไอเดียกลายเป็นผลิตภัณฑ์",
       'j2.t': 'เริ่มสร้าง Norswor', 'j2.d': "เริ่มลงมือสร้างแบรนด์เดียวที่รวมผลิตภัณฑ์ของผมไว้ด้วยกัน",
-      'j3.t': 'Zoky', 'j3.d': "สร้างผลิตภัณฑ์ที่ให้ความสำคัญกับประสบการณ์ที่เรียบง่าย",
-      'j4.t': 'Zoky Merchant', 'j4.d': 'ขยาย Zoky สู่ร้านค้า ด้วยเครื่องมือที่สร้างเพื่อธุรกิจของพวกเขา',
-      'j5.t': 'Posel POS', 'j5.d': 'นำระบบขายหน้าร้านที่เรียบง่ายและเชื่อถือได้สู่ธุรกิจ',
+      'j3.t': 'Zoky', 'j3.d': "สร้างแพลตฟอร์มสั่งอาหารออนไลน์ที่เชื่อมต่อลูกค้า ร้านอาหาร และการจัดส่ง",
+      'j4.t': 'Zoky Merchant', 'j4.d': "ต่อยอด Zoky ด้วยระบบจัดการร้านค้าสำหรับร้านอาหาร",
+      'j5.t': 'Posel POS', 'j5.d': "สร้างระบบขายหน้าร้านและบริหารจัดการธุรกิจสำหรับร้านค้า",
       'j6.t': 'ก้าวต่อไป', 'j6.d': 'สร้างต่อ เรียนรู้ต่อ — และทำให้ไอเดียถัดไปเป็นจริง',
       'contact.label': 'ติดต่อ', 'contact.title': 'มีไอเดียไหม? มาคุยกัน',
       'contact.lead': "เปิดรับความร่วมมือและการพูดคุย",
@@ -155,58 +155,4 @@
       c.style.setProperty('--mx', x + 'px'); c.style.setProperty('--my', y + 'px');
     });
   });
-
-  /* ---------- hero particle network ---------- */
-  var cv = document.getElementById('bg');
-  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (cv && cv.getContext && !reduce) {
-    var ctx = cv.getContext('2d'), W, H, pts = [], mouse = { x: -999, y: -999 }, running = true;
-    function size() {
-      var dpr = Math.min(devicePixelRatio || 1, 2);
-      W = cv.clientWidth; H = cv.clientHeight;
-      cv.width = W * dpr; cv.height = H * dpr;
-      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      var n = Math.round(Math.min(90, (W * H) / 16000));
-      pts = [];
-      for (var i = 0; i < n; i++) pts.push({ x: Math.random() * W, y: Math.random() * H, vx: (Math.random() - .5) * .25, vy: (Math.random() - .5) * .25 });
-    }
-    function frame() {
-      if (!running) return;
-      ctx.clearRect(0, 0, W, H);
-      for (var i = 0; i < pts.length; i++) {
-        var p = pts[i];
-        p.x += p.vx; p.y += p.vy;
-        if (p.x < 0 || p.x > W) p.vx *= -1;
-        if (p.y < 0 || p.y > H) p.vy *= -1;
-        ctx.fillStyle = 'rgba(127,176,255,.7)';
-        ctx.beginPath(); ctx.arc(p.x, p.y, 1.3, 0, 6.283); ctx.fill();
-        for (var j = i + 1; j < pts.length; j++) {
-          var q2 = pts[j], dx = p.x - q2.x, dy = p.y - q2.y, d = dx * dx + dy * dy;
-          if (d < 14000) {
-            ctx.strokeStyle = 'rgba(77,141,255,' + (0.22 * (1 - d / 14000)) + ')';
-            ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(q2.x, q2.y); ctx.stroke();
-          }
-        }
-        var mx = p.x - mouse.x, my = p.y - mouse.y, md = mx * mx + my * my;
-        if (md < 20000) {
-          ctx.strokeStyle = 'rgba(255,255,255,' + (0.3 * (1 - md / 20000)) + ')';
-          ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(mouse.x, mouse.y); ctx.stroke();
-        }
-      }
-      requestAnimationFrame(frame);
-    }
-    size();
-    var rt; addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(size, 150); });
-    if (fine) {
-      cv.parentElement.addEventListener('pointermove', function (e) { var r = cv.getBoundingClientRect(); mouse.x = e.clientX - r.left; mouse.y = e.clientY - r.top; });
-      cv.parentElement.addEventListener('pointerleave', function () { mouse.x = mouse.y = -999; });
-    }
-    if ('IntersectionObserver' in window) {
-      new IntersectionObserver(function (es) {
-        var vis = es[0].isIntersecting;
-        if (vis && !running) { running = true; requestAnimationFrame(frame); } else if (!vis) running = false;
-      }).observe(cv);
-    }
-    requestAnimationFrame(frame);
-  }
 })();
