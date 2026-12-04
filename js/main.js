@@ -1,0 +1,204 @@
+(function () {
+  'use strict';
+  var doc = document.documentElement;
+  doc.classList.add('js');
+
+  /* ---------- i18n ---------- */
+  var T = {
+    en: {
+      skip: 'Skip to content',
+      'nav.about': 'About', 'nav.projects': 'Projects', 'nav.vision': 'Vision', 'nav.journey': 'Journey', 'nav.contact': 'Contact',
+      'hero.eyebrow': 'Technology Entrepreneur · Innovator · Founder of Norswor',
+      'hero.title': 'Ideas become reality.',
+      'hero.lead': "I'm Warren Norswor. I build products and companies that turn bold ideas into things people use every day.",
+      'hero.cta1': 'Explore projects', 'hero.cta2': 'Get in touch',
+      'about.label': 'About me', 'about.title': 'Building technology with purpose.',
+      'about.p1': "I'm a technology entrepreneur and innovator, and the founder of Norswor — a home for products and ventures built around simplicity, craft and real-world impact.",
+      'about.p2': 'I believe great technology should feel effortless. My work blends product thinking, engineering and design to take an idea from a sketch to something real, and then make it better every day.',
+      'about.s1': 'Products & ventures', 'about.s2': 'Founder-led studio', 'about.s3': 'Curiosity',
+      'projects.label': 'Projects', 'projects.title': "Things I'm building.",
+      'p1.tag': 'Parent brand & venture studio', 'p1.desc': 'The foundation behind everything I create — a brand and studio dedicated to turning ideas into well-crafted products.',
+      'p2.tag': 'Digital product', 'p2.desc': 'A modern product designed to be simple, fast and delightful to use, built with a relentless focus on experience.',
+      'p3.tag': 'Messaging & communication', 'p3.desc': 'A conversation platform that brings people closer through clean, fast and thoughtful communication.',
+      'p4.tag': 'Artificial intelligence', 'p4.desc': 'Applied AI that augments how people work and create — practical, accessible and built for real use.',
+      'vision.label': 'Vision', 'vision.quote': 'A world where anyone with an idea has the tools to make it real.',
+      'v1.t': 'Simplicity', 'v1.d': 'Remove the unnecessary. The best products feel obvious.',
+      'v2.t': 'Craft', 'v2.d': 'Details matter. Quality is built in, never added later.',
+      'v3.t': 'Impact', 'v3.d': 'Technology should make real lives better, at scale.',
+      'journey.label': 'Journey', 'journey.title': 'From idea to impact.',
+      'j1.t': 'Curiosity', 'j1.d': 'A deep fascination with technology and how ideas become products.',
+      'j2.t': 'Founding Norswor', 'j2.d': 'Creating a brand and studio to bring ventures under one vision.',
+      'j3.t': 'Zoky & WynChat', 'j3.d': 'Shipping products that put simple, delightful experiences first.',
+      'j4.t': 'Norswor AI', 'j4.d': 'Embracing artificial intelligence to unlock the next generation of tools.',
+      'j5.t': "What's next", 'j5.d': 'Keep building, keep learning — and turn the next idea into reality.',
+      'contact.label': 'Contact', 'contact.title': "Have an idea? Let's talk.",
+      'contact.lead': 'Open to collaborations, partnerships and conversations about building the future.',
+      'footer.rights': 'All rights reserved.', 'footer.top': 'Back to top ↑'
+    },
+    th: {
+      skip: 'ข้ามไปยังเนื้อหา',
+      'nav.about': 'เกี่ยวกับ', 'nav.projects': 'โปรเจกต์', 'nav.vision': 'วิสัยทัศน์', 'nav.journey': 'เส้นทาง', 'nav.contact': 'ติดต่อ',
+      'hero.eyebrow': 'ผู้ประกอบการด้านเทคโนโลยี · นักสร้างสรรค์นวัตกรรม · ผู้ก่อตั้ง Norswor',
+      'hero.title': 'ไอเดียกลายเป็นจริง',
+      'hero.lead': 'ผม Warren Norswor สร้างผลิตภัณฑ์และธุรกิจที่เปลี่ยนไอเดียกล้า ๆ ให้เป็นสิ่งที่ผู้คนใช้ได้ทุกวัน',
+      'hero.cta1': 'ดูโปรเจกต์', 'hero.cta2': 'ติดต่อผม',
+      'about.label': 'เกี่ยวกับผม', 'about.title': 'สร้างเทคโนโลยีอย่างมีจุดมุ่งหมาย',
+      'about.p1': 'ผมเป็นผู้ประกอบการและนักสร้างสรรค์นวัตกรรมด้านเทคโนโลยี และเป็นผู้ก่อตั้ง Norswor — บ้านของผลิตภัณฑ์และธุรกิจที่ยึดความเรียบง่าย ความประณีต และผลลัพธ์ที่จับต้องได้',
+      'about.p2': 'ผมเชื่อว่าเทคโนโลยีที่ดีควรใช้งานได้อย่างลื่นไหล งานของผมผสมการคิดเชิงผลิตภัณฑ์ วิศวกรรม และการออกแบบ เพื่อเปลี่ยนไอเดียจากภาพร่างให้เป็นของจริง แล้วพัฒนาให้ดีขึ้นทุกวัน',
+      'about.s1': 'ผลิตภัณฑ์และธุรกิจ', 'about.s2': 'สตูดิโอที่นำโดยผู้ก่อตั้ง', 'about.s3': 'ความอยากรู้อยากเห็น',
+      'projects.label': 'โปรเจกต์', 'projects.title': 'สิ่งที่ผมกำลังสร้าง',
+      'p1.tag': 'แบรนด์หลักและสตูดิโอสร้างธุรกิจ', 'p1.desc': 'รากฐานของทุกสิ่งที่ผมสร้าง — แบรนด์และสตูดิโอที่มุ่งเปลี่ยนไอเดียให้เป็นผลิตภัณฑ์คุณภาพ',
+      'p2.tag': 'ผลิตภัณฑ์ดิจิทัล', 'p2.desc': 'ผลิตภัณฑ์ยุคใหม่ที่เรียบง่าย รวดเร็ว และน่าใช้ สร้างขึ้นด้วยความใส่ใจในประสบการณ์ผู้ใช้',
+      'p3.tag': 'การส่งข้อความและการสื่อสาร', 'p3.desc': 'แพลตฟอร์มสนทนาที่ทำให้ผู้คนใกล้ชิดกันมากขึ้นด้วยการสื่อสารที่สะอาด รวดเร็ว และใส่ใจ',
+      'p4.tag': 'ปัญญาประดิษฐ์', 'p4.desc': 'AI เชิงประยุกต์ที่ช่วยเสริมวิธีทำงานและสร้างสรรค์ของผู้คน — ใช้ได้จริง เข้าถึงง่าย',
+      'vision.label': 'วิสัยทัศน์', 'vision.quote': 'โลกที่ทุกคนที่มีไอเดียมีเครื่องมือที่จะทำให้มันเป็นจริงได้',
+      'v1.t': 'ความเรียบง่าย', 'v1.d': 'ตัดสิ่งที่ไม่จำเป็นออก ผลิตภัณฑ์ที่ดีที่สุดให้ความรู้สึกเป็นธรรมชาติ',
+      'v2.t': 'ความประณีต', 'v2.d': 'รายละเอียดสำคัญ คุณภาพต้องอยู่ในตัวผลงานตั้งแต่ต้น',
+      'v3.t': 'ผลกระทบ', 'v3.d': 'เทคโนโลยีควรทำให้ชีวิตผู้คนดีขึ้นจริง ในวงกว้าง',
+      'journey.label': 'เส้นทาง', 'journey.title': 'จากไอเดียสู่ผลลัพธ์',
+      'j1.t': 'ความอยากรู้', 'j1.d': 'หลงใหลในเทคโนโลยีและวิธีที่ไอเดียกลายเป็นผลิตภัณฑ์',
+      'j2.t': 'ก่อตั้ง Norswor', 'j2.d': 'สร้างแบรนด์และสตูดิโอเพื่อรวมธุรกิจต่าง ๆ ไว้ภายใต้วิสัยทัศน์เดียว',
+      'j3.t': 'Zoky และ WynChat', 'j3.d': 'ส่งมอบผลิตภัณฑ์ที่ให้ความสำคัญกับประสบการณ์ที่เรียบง่ายและน่าประทับใจ',
+      'j4.t': 'Norswor AI', 'j4.d': 'ก้าวสู่ปัญญาประดิษฐ์ เพื่อปลดล็อกเครื่องมือยุคถัดไป',
+      'j5.t': 'ก้าวต่อไป', 'j5.d': 'สร้างต่อ เรียนรู้ต่อ — และทำให้ไอเดียถัดไปเป็นจริง',
+      'contact.label': 'ติดต่อ', 'contact.title': 'มีไอเดียไหม? มาคุยกัน',
+      'contact.lead': 'เปิดรับความร่วมมือ พันธมิตร และบทสนทนาเกี่ยวกับการสร้างอนาคตร่วมกัน',
+      'footer.rights': 'สงวนลิขสิทธิ์', 'footer.top': 'กลับขึ้นด้านบน ↑'
+    }
+  };
+  var meta = {
+    en: ['Warren Norswor — Technology Entrepreneur & Founder of Norswor', 'Warren Norswor is a technology entrepreneur, innovator, and founder of Norswor. Ideas become reality — explore Norswor, Zoky, WynChat and Norswor AI.'],
+    th: ['Warren Norswor — ผู้ประกอบการด้านเทคโนโลยีและผู้ก่อตั้ง Norswor', 'Warren Norswor ผู้ประกอบการด้านเทคโนโลยี นักสร้างสรรค์นวัตกรรม และผู้ก่อตั้ง Norswor ไอเดียกลายเป็นจริง — พบกับ Norswor, Zoky, WynChat และ Norswor AI']
+  };
+  var langBtns = document.querySelectorAll('[data-lang]');
+
+  function setLang(l, save) {
+    if (!T[l]) l = 'en';
+    doc.lang = l;
+    document.querySelectorAll('[data-i18n]').forEach(function (el) {
+      var v = T[l][el.getAttribute('data-i18n')];
+      if (v != null) el.textContent = v;
+    });
+    langBtns.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.lang === l)); });
+    document.title = meta[l][0];
+    var d = document.querySelector('meta[name=description]');
+    if (d) d.setAttribute('content', meta[l][1]);
+    if (save) { try { localStorage.setItem('lang', l); } catch (e) {} }
+  }
+  langBtns.forEach(function (b) { b.addEventListener('click', function () { setLang(b.dataset.lang, true); }); });
+
+  var saved = null;
+  try { saved = localStorage.getItem('lang'); } catch (e) {}
+  var q = new URLSearchParams(location.search).get('lang');
+  var pref = q || saved || ((navigator.language || '').toLowerCase().indexOf('th') === 0 ? 'th' : 'en');
+  if (pref !== 'en') setLang(pref, false);
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  /* ---------- nav ---------- */
+  var nav = document.getElementById('nav');
+  var burger = document.getElementById('burger');
+  var links = document.getElementById('links');
+  var bar = document.getElementById('progress');
+  function toggleMenu(open) {
+    burger.setAttribute('aria-expanded', String(open));
+    links.classList.toggle('open', open);
+    document.body.style.overflow = open ? 'hidden' : '';
+  }
+  burger.addEventListener('click', function () { toggleMenu(burger.getAttribute('aria-expanded') !== 'true'); });
+  links.addEventListener('click', function (e) { if (e.target.tagName === 'A') toggleMenu(false); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') toggleMenu(false); });
+
+  var ticking = false;
+  function onScroll() {
+    nav.classList.toggle('solid', window.scrollY > 30);
+    var h = doc.scrollHeight - innerHeight;
+    bar.style.width = (h > 0 ? (scrollY / h) * 100 : 0) + '%';
+    ticking = false;
+  }
+  addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
+  onScroll();
+
+  /* active link */
+  var sections = document.querySelectorAll('main section[id]');
+  if ('IntersectionObserver' in window) {
+    var spy = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (e.isIntersecting) {
+          links.querySelectorAll('a').forEach(function (a) { a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id); });
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach(function (s) { spy.observe(s); });
+
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+  } else {
+    document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('in'); });
+  }
+
+  /* ---------- card glow + tilt ---------- */
+  var fine = matchMedia('(hover:hover) and (pointer:fine)').matches;
+  document.querySelectorAll('.card').forEach(function (c) {
+    c.addEventListener('pointermove', function (e) {
+      var r = c.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top;
+      c.style.setProperty('--mx', x + 'px'); c.style.setProperty('--my', y + 'px');
+    });
+  });
+
+  /* ---------- hero particle network ---------- */
+  var cv = document.getElementById('bg');
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (cv && cv.getContext && !reduce) {
+    var ctx = cv.getContext('2d'), W, H, pts = [], mouse = { x: -999, y: -999 }, running = true;
+    function size() {
+      var dpr = Math.min(devicePixelRatio || 1, 2);
+      W = cv.clientWidth; H = cv.clientHeight;
+      cv.width = W * dpr; cv.height = H * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      var n = Math.round(Math.min(90, (W * H) / 16000));
+      pts = [];
+      for (var i = 0; i < n; i++) pts.push({ x: Math.random() * W, y: Math.random() * H, vx: (Math.random() - .5) * .25, vy: (Math.random() - .5) * .25 });
+    }
+    function frame() {
+      if (!running) return;
+      ctx.clearRect(0, 0, W, H);
+      for (var i = 0; i < pts.length; i++) {
+        var p = pts[i];
+        p.x += p.vx; p.y += p.vy;
+        if (p.x < 0 || p.x > W) p.vx *= -1;
+        if (p.y < 0 || p.y > H) p.vy *= -1;
+        ctx.fillStyle = 'rgba(127,176,255,.7)';
+        ctx.beginPath(); ctx.arc(p.x, p.y, 1.3, 0, 6.283); ctx.fill();
+        for (var j = i + 1; j < pts.length; j++) {
+          var q2 = pts[j], dx = p.x - q2.x, dy = p.y - q2.y, d = dx * dx + dy * dy;
+          if (d < 14000) {
+            ctx.strokeStyle = 'rgba(77,141,255,' + (0.22 * (1 - d / 14000)) + ')';
+            ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(q2.x, q2.y); ctx.stroke();
+          }
+        }
+        var mx = p.x - mouse.x, my = p.y - mouse.y, md = mx * mx + my * my;
+        if (md < 20000) {
+          ctx.strokeStyle = 'rgba(255,255,255,' + (0.3 * (1 - md / 20000)) + ')';
+          ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(mouse.x, mouse.y); ctx.stroke();
+        }
+      }
+      requestAnimationFrame(frame);
+    }
+    size();
+    var rt; addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(size, 150); });
+    if (fine) {
+      cv.parentElement.addEventListener('pointermove', function (e) { var r = cv.getBoundingClientRect(); mouse.x = e.clientX - r.left; mouse.y = e.clientY - r.top; });
+      cv.parentElement.addEventListener('pointerleave', function () { mouse.x = mouse.y = -999; });
+    }
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (es) {
+        var vis = es[0].isIntersecting;
+        if (vis && !running) { running = true; requestAnimationFrame(frame); } else if (!vis) running = false;
+      }).observe(cv);
+    }
+    requestAnimationFrame(frame);
+  }
+})();
