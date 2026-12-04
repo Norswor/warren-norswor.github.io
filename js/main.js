@@ -9,7 +9,7 @@
       skip: 'Skip to content',
       'nav.about': 'About', 'nav.projects': 'Projects', 'nav.vision': 'Vision', 'nav.journey': 'Journey', 'nav.contact': 'Contact',
       'hero.eyebrow': "Founder of Norswor · Building with AI",
-      'hero.title': 'Ideas become reality.',
+      'hero.t1': 'Ideas become', 'hero.t2': 'reality.',
       'hero.lead': "I'm Warren Norswor. I use AI to turn ideas into real products, one step at a time.",
       'hero.cta1': 'Explore projects', 'hero.cta2': 'Get in touch',
       'about.label': 'About me', 'about.title': "Turning ideas into real things.",
@@ -43,7 +43,7 @@
       skip: 'ข้ามไปยังเนื้อหา',
       'nav.about': 'เกี่ยวกับ', 'nav.projects': 'โปรเจกต์', 'nav.vision': 'วิสัยทัศน์', 'nav.journey': 'เส้นทาง', 'nav.contact': 'ติดต่อ',
       'hero.eyebrow': "ผู้ก่อตั้ง Norswor · สร้างผลงานด้วย AI",
-      'hero.title': 'ไอเดียกลายเป็นจริง',
+      'hero.t1': 'ไอเดีย', 'hero.t2': 'กลายเป็นจริง',
       'hero.lead': "ผม Warren Norswor ผมใช้ AI เปลี่ยนไอเดียให้เป็นผลิตภัณฑ์จริง ทีละก้าว",
       'hero.cta1': 'ดูโปรเจกต์', 'hero.cta2': 'ติดต่อผม',
       'about.label': 'เกี่ยวกับผม', 'about.title': "ลงมือทำให้ไอเดียกลายเป็นของจริง",
@@ -155,58 +155,4 @@
       c.style.setProperty('--mx', x + 'px'); c.style.setProperty('--my', y + 'px');
     });
   });
-
-  /* ---------- hero particle network ---------- */
-  var cv = document.getElementById('bg');
-  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (cv && cv.getContext && !reduce) {
-    var ctx = cv.getContext('2d'), W, H, pts = [], mouse = { x: -999, y: -999 }, running = true;
-    function size() {
-      var dpr = Math.min(devicePixelRatio || 1, 2);
-      W = cv.clientWidth; H = cv.clientHeight;
-      cv.width = W * dpr; cv.height = H * dpr;
-      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      var n = Math.round(Math.min(90, (W * H) / 16000));
-      pts = [];
-      for (var i = 0; i < n; i++) pts.push({ x: Math.random() * W, y: Math.random() * H, vx: (Math.random() - .5) * .25, vy: (Math.random() - .5) * .25 });
-    }
-    function frame() {
-      if (!running) return;
-      ctx.clearRect(0, 0, W, H);
-      for (var i = 0; i < pts.length; i++) {
-        var p = pts[i];
-        p.x += p.vx; p.y += p.vy;
-        if (p.x < 0 || p.x > W) p.vx *= -1;
-        if (p.y < 0 || p.y > H) p.vy *= -1;
-        ctx.fillStyle = 'rgba(127,176,255,.7)';
-        ctx.beginPath(); ctx.arc(p.x, p.y, 1.3, 0, 6.283); ctx.fill();
-        for (var j = i + 1; j < pts.length; j++) {
-          var q2 = pts[j], dx = p.x - q2.x, dy = p.y - q2.y, d = dx * dx + dy * dy;
-          if (d < 14000) {
-            ctx.strokeStyle = 'rgba(77,141,255,' + (0.22 * (1 - d / 14000)) + ')';
-            ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(q2.x, q2.y); ctx.stroke();
-          }
-        }
-        var mx = p.x - mouse.x, my = p.y - mouse.y, md = mx * mx + my * my;
-        if (md < 20000) {
-          ctx.strokeStyle = 'rgba(255,255,255,' + (0.3 * (1 - md / 20000)) + ')';
-          ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(mouse.x, mouse.y); ctx.stroke();
-        }
-      }
-      requestAnimationFrame(frame);
-    }
-    size();
-    var rt; addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(size, 150); });
-    if (fine) {
-      cv.parentElement.addEventListener('pointermove', function (e) { var r = cv.getBoundingClientRect(); mouse.x = e.clientX - r.left; mouse.y = e.clientY - r.top; });
-      cv.parentElement.addEventListener('pointerleave', function () { mouse.x = mouse.y = -999; });
-    }
-    if ('IntersectionObserver' in window) {
-      new IntersectionObserver(function (es) {
-        var vis = es[0].isIntersecting;
-        if (vis && !running) { running = true; requestAnimationFrame(frame); } else if (!vis) running = false;
-      }).observe(cv);
-    }
-    requestAnimationFrame(frame);
-  }
 })();
