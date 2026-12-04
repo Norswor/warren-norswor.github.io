@@ -19,8 +19,7 @@
       'projects.label': 'Projects', 'projects.title': "Things I'm building.",
       'p1.tag': 'Parent brand & venture studio', 'p1.desc': 'The foundation behind everything I create — a brand and studio dedicated to turning ideas into well-crafted products.',
       'p2.tag': 'Digital product', 'p2.desc': 'A modern product designed to be simple, fast and delightful to use, built with a relentless focus on experience.',
-      'p3.tag': 'Messaging & communication', 'p3.desc': 'A conversation platform that brings people closer through clean, fast and thoughtful communication.',
-      'p4.tag': 'Artificial intelligence', 'p4.desc': 'Applied AI that augments how people work and create — practical, accessible and built for real use.',
+      'p3.tag': 'Tools for merchants', 'p3.desc': 'The merchant side of Zoky — simple tools that help businesses reach customers and run smoothly.',
       'vision.label': 'Vision', 'vision.quote': 'A world where anyone with an idea has the tools to make it real.',
       'v1.t': 'Simplicity', 'v1.d': 'Remove the unnecessary. The best products feel obvious.',
       'v2.t': 'Craft', 'v2.d': 'Details matter. Quality is built in, never added later.',
@@ -28,8 +27,8 @@
       'journey.label': 'Journey', 'journey.title': 'From idea to impact.',
       'j1.t': 'Curiosity', 'j1.d': 'A deep fascination with technology and how ideas become products.',
       'j2.t': 'Founding Norswor', 'j2.d': 'Creating a brand and studio to bring ventures under one vision.',
-      'j3.t': 'Zoky & WynChat', 'j3.d': 'Shipping products that put simple, delightful experiences first.',
-      'j4.t': 'Norswor AI', 'j4.d': 'Embracing artificial intelligence to unlock the next generation of tools.',
+      'j3.t': 'Zoky', 'j3.d': 'Launching a product that puts a simple, delightful experience first.',
+      'j4.t': 'Zoky Merchant', 'j4.d': 'Extending Zoky to merchants with tools built for their business.',
       'j5.t': "What's next", 'j5.d': 'Keep building, keep learning — and turn the next idea into reality.',
       'contact.label': 'Contact', 'contact.title': "Have an idea? Let's talk.",
       'contact.lead': 'Open to collaborations, partnerships and conversations about building the future.',
@@ -49,8 +48,7 @@
       'projects.label': 'โปรเจกต์', 'projects.title': 'สิ่งที่ผมกำลังสร้าง',
       'p1.tag': 'แบรนด์หลักและสตูดิโอสร้างธุรกิจ', 'p1.desc': 'รากฐานของทุกสิ่งที่ผมสร้าง — แบรนด์และสตูดิโอที่มุ่งเปลี่ยนไอเดียให้เป็นผลิตภัณฑ์คุณภาพ',
       'p2.tag': 'ผลิตภัณฑ์ดิจิทัล', 'p2.desc': 'ผลิตภัณฑ์ยุคใหม่ที่เรียบง่าย รวดเร็ว และน่าใช้ สร้างขึ้นด้วยความใส่ใจในประสบการณ์ผู้ใช้',
-      'p3.tag': 'การส่งข้อความและการสื่อสาร', 'p3.desc': 'แพลตฟอร์มสนทนาที่ทำให้ผู้คนใกล้ชิดกันมากขึ้นด้วยการสื่อสารที่สะอาด รวดเร็ว และใส่ใจ',
-      'p4.tag': 'ปัญญาประดิษฐ์', 'p4.desc': 'AI เชิงประยุกต์ที่ช่วยเสริมวิธีทำงานและสร้างสรรค์ของผู้คน — ใช้ได้จริง เข้าถึงง่าย',
+      'p3.tag': 'เครื่องมือสำหรับร้านค้า', 'p3.desc': 'ฝั่งร้านค้าของ Zoky — เครื่องมือเรียบง่ายที่ช่วยให้ธุรกิจเข้าถึงลูกค้าและดำเนินงานได้ราบรื่น',
       'vision.label': 'วิสัยทัศน์', 'vision.quote': 'โลกที่ทุกคนที่มีไอเดียมีเครื่องมือที่จะทำให้มันเป็นจริงได้',
       'v1.t': 'ความเรียบง่าย', 'v1.d': 'ตัดสิ่งที่ไม่จำเป็นออก ผลิตภัณฑ์ที่ดีที่สุดให้ความรู้สึกเป็นธรรมชาติ',
       'v2.t': 'ความประณีต', 'v2.d': 'รายละเอียดสำคัญ คุณภาพต้องอยู่ในตัวผลงานตั้งแต่ต้น',
@@ -58,8 +56,8 @@
       'journey.label': 'เส้นทาง', 'journey.title': 'จากไอเดียสู่ผลลัพธ์',
       'j1.t': 'ความอยากรู้', 'j1.d': 'หลงใหลในเทคโนโลยีและวิธีที่ไอเดียกลายเป็นผลิตภัณฑ์',
       'j2.t': 'ก่อตั้ง Norswor', 'j2.d': 'สร้างแบรนด์และสตูดิโอเพื่อรวมธุรกิจต่าง ๆ ไว้ภายใต้วิสัยทัศน์เดียว',
-      'j3.t': 'Zoky และ WynChat', 'j3.d': 'ส่งมอบผลิตภัณฑ์ที่ให้ความสำคัญกับประสบการณ์ที่เรียบง่ายและน่าประทับใจ',
-      'j4.t': 'Norswor AI', 'j4.d': 'ก้าวสู่ปัญญาประดิษฐ์ เพื่อปลดล็อกเครื่องมือยุคถัดไป',
+      'j3.t': 'Zoky', 'j3.d': 'ส่งมอบผลิตภัณฑ์ที่ให้ความสำคัญกับประสบการณ์ที่เรียบง่ายและน่าประทับใจ',
+      'j4.t': 'Zoky Merchant', 'j4.d': 'ขยาย Zoky สู่ร้านค้า ด้วยเครื่องมือที่สร้างเพื่อธุรกิจของพวกเขา',
       'j5.t': 'ก้าวต่อไป', 'j5.d': 'สร้างต่อ เรียนรู้ต่อ — และทำให้ไอเดียถัดไปเป็นจริง',
       'contact.label': 'ติดต่อ', 'contact.title': 'มีไอเดียไหม? มาคุยกัน',
       'contact.lead': 'เปิดรับความร่วมมือ พันธมิตร และบทสนทนาเกี่ยวกับการสร้างอนาคตร่วมกัน',
@@ -67,8 +65,8 @@
     }
   };
   var meta = {
-    en: ['Warren Norswor — Technology Entrepreneur & Founder of Norswor', 'Warren Norswor is a technology entrepreneur, innovator, and founder of Norswor. Ideas become reality — explore Norswor, Zoky, WynChat and Norswor AI.'],
-    th: ['Warren Norswor — ผู้ประกอบการด้านเทคโนโลยีและผู้ก่อตั้ง Norswor', 'Warren Norswor ผู้ประกอบการด้านเทคโนโลยี นักสร้างสรรค์นวัตกรรม และผู้ก่อตั้ง Norswor ไอเดียกลายเป็นจริง — พบกับ Norswor, Zoky, WynChat และ Norswor AI']
+    en: ['Warren Norswor — Technology Entrepreneur & Founder of Norswor', 'Warren Norswor is a technology entrepreneur, innovator, and founder of Norswor. Ideas become reality — explore Norswor, Zoky and Zoky Merchant.'],
+    th: ['Warren Norswor — ผู้ประกอบการด้านเทคโนโลยีและผู้ก่อตั้ง Norswor', 'Warren Norswor ผู้ประกอบการด้านเทคโนโลยี นักสร้างสรรค์นวัตกรรม และผู้ก่อตั้ง Norswor ไอเดียกลายเป็นจริง — พบกับ Norswor, Zoky และ Zoky Merchant']
   };
   var langBtns = document.querySelectorAll('[data-lang]');
 

@@ -75,7 +75,7 @@ html[lang=th] h2{line-height:1.35;letter-spacing:0}
 .head{margin-bottom:3.5rem}
 
 /* Cards */
-.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:1.25rem}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}
 .card{position:relative;padding:2.2rem;border:1px solid var(--line);border-radius:22px;background:var(--card);overflow:hidden;transition:border-color .4s,background .4s,transform .5s var(--ease),opacity .9s var(--ease);transform-style:preserve-3d}
 .card::before{content:"";position:absolute;inset:0;background:radial-gradient(400px circle at var(--mx,50%) var(--my,0%),rgba(77,141,255,.16),transparent 60%);opacity:0;transition:opacity .4s;pointer-events:none}
 .card:hover{border-color:rgba(127,176,255,.5);background:rgba(77,141,255,.05)}
@@ -120,6 +120,7 @@ html[lang=th] .contact h2{max-width:22ch}
 
 /* Responsive */
 @media (max-width:900px){
+  .cards{grid-template-columns:1fr}
   .grid2{grid-template-columns:1fr}
   .pillars{grid-template-columns:1fr}
 }
