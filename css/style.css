@@ -23,7 +23,7 @@ img{max-width:100%}
 .nav{position:fixed;inset:0 0 auto 0;z-index:100;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem max(1.25rem,calc((100% - 1080px)/2));padding-top:calc(.7rem + env(safe-area-inset-top));border-bottom:1px solid transparent;transition:border-color .4s}
 .nav::before{content:"";position:absolute;inset:0;z-index:-1;background:rgba(255,255,255,.72);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px)}
 .nav.solid{border-color:var(--line)}
-.brand{display:flex;align-items:center;gap:.6rem;font-weight:600;font-size:.95rem;letter-spacing:-.01em}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:.85rem;letter-spacing:.14em;white-space:nowrap}
 .brand img{display:block}
 .links{display:flex;gap:2rem;font-size:.85rem}
 .links a{color:var(--mut);transition:color .3s}
@@ -147,6 +147,7 @@ html[lang=th] .contact h2{max-width:22ch}
   .links a{color:var(--fg)}
 }
 @media (max-width:640px){
+  .brand{font-size:.74rem;letter-spacing:.1em;gap:.5rem}
   .cards{grid-template-columns:1fr}
   .card{padding:1.8rem}
   .stats strong{font-size:2rem}

@@ -10,7 +10,7 @@
       'nav.about': 'About', 'nav.projects': 'Projects', 'nav.vision': 'Vision', 'nav.journey': 'Journey', 'nav.contact': 'Contact',
       'hero.eyebrow': "Founder of Norswor · Building with AI",
       'hero.t1': 'Ideas become', 'hero.t2': 'reality.',
-      'hero.lead': "I'm Warren Norswor. I use AI to turn ideas into real products, one step at a time.",
+      'hero.lead': "I'm WARREN NORSWOR. I use AI to turn ideas into real products, one step at a time.",
       'hero.cta1': 'Explore projects', 'hero.cta2': 'Get in touch',
       'about.label': 'About me', 'about.title': "Turning ideas into real things.",
       'about.p1': "Hello, I'm Worapon Padsena, known as WARREN, founder of Norswor.",
@@ -44,7 +44,7 @@
       'nav.about': 'เกี่ยวกับ', 'nav.projects': 'โปรเจกต์', 'nav.vision': 'วิสัยทัศน์', 'nav.journey': 'เส้นทาง', 'nav.contact': 'ติดต่อ',
       'hero.eyebrow': "ผู้ก่อตั้ง Norswor · สร้างผลงานด้วย AI",
       'hero.t1': 'ไอเดีย', 'hero.t2': 'กลายเป็นจริง',
-      'hero.lead': "ผม Warren Norswor ผมใช้ AI เปลี่ยนไอเดียให้เป็นผลิตภัณฑ์จริง ทีละก้าว",
+      'hero.lead': "ผม WARREN NORSWOR ผมใช้ AI เปลี่ยนไอเดียให้เป็นผลิตภัณฑ์จริง ทีละก้าว",
       'hero.cta1': 'ดูโปรเจกต์', 'hero.cta2': 'ติดต่อผม',
       'about.label': 'เกี่ยวกับผม', 'about.title': "ลงมือทำให้ไอเดียกลายเป็นของจริง",
       'about.p1': "สวัสดี ผมชื่อ Worapon Padsena หรือที่รู้จักในชื่อ WARREN ผู้ก่อตั้ง Norswor",
@@ -75,8 +75,8 @@
     }
   };
   var meta = {
-    en: ['Warren Norswor — Founder of Norswor', "Warren Norswor is the founder of Norswor. Ideas become reality — explore Norswor, Zoky, Zoky Merchant and Posel POS."],
-    th: ['Warren Norswor — ผู้ก่อตั้ง Norswor', 'Warren Norswor ผู้ก่อตั้ง Norswor ไอเดียกลายเป็นจริง — พบกับ Norswor, Zoky, Zoky Merchant และ Posel POS']
+    en: ['WARREN NORSWOR — Founder of Norswor', "WARREN NORSWOR is the founder of Norswor. Ideas become reality — explore Norswor, Zoky, Zoky Merchant and Posel POS."],
+    th: ['WARREN NORSWOR — ผู้ก่อตั้ง Norswor', 'WARREN NORSWOR ผู้ก่อตั้ง Norswor ไอเดียกลายเป็นจริง — พบกับ Norswor, Zoky, Zoky Merchant และ Posel POS']
   };
   var langBtns = document.querySelectorAll('[data-lang]');
 
