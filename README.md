@@ -6,4 +6,4 @@ Static, bilingual (EN/TH) portfolio. Plain HTML, CSS and JS — no build step, n
 - `css/style.css`, `js/main.js` — styles, i18n, animations
 - `assets/` — favicon and social share image
 
-Publish via GitHub Pages: Settings → Pages → Deploy from branch → `main` / root.
+Published with GitHub Pages at https://warrennorswor.wynos.online/ (custom domain via the `CNAME` file; DNS CNAME `warrennorswor` → `norswor.github.io`).
