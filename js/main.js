@@ -19,6 +19,7 @@
       'projects.label': 'Projects', 'projects.title': "Things I'm building.",
       'p1.tag': 'Parent brand & venture studio', 'p1.desc': 'The foundation behind everything I create — a brand and studio dedicated to turning ideas into well-crafted products.',
       'p2.tag': 'Digital product', 'p2.desc': 'A modern product designed to be simple, fast and delightful to use, built with a relentless focus on experience.',
+      'p4.tag': 'Point-of-sale system', 'p4.desc': 'A point-of-sale system that makes selling fast and simple, from the counter to the daily report.',
       'p3.tag': 'Tools for merchants', 'p3.desc': 'The merchant side of Zoky — simple tools that help businesses reach customers and run smoothly.',
       'vision.label': 'Vision', 'vision.quote': 'A world where anyone with an idea has the tools to make it real.',
       'v1.t': 'Simplicity', 'v1.d': 'Remove the unnecessary. The best products feel obvious.',
@@ -29,7 +30,8 @@
       'j2.t': 'Founding Norswor', 'j2.d': 'Creating a brand and studio to bring ventures under one vision.',
       'j3.t': 'Zoky', 'j3.d': 'Launching a product that puts a simple, delightful experience first.',
       'j4.t': 'Zoky Merchant', 'j4.d': 'Extending Zoky to merchants with tools built for their business.',
-      'j5.t': "What's next", 'j5.d': 'Keep building, keep learning — and turn the next idea into reality.',
+      'j5.t': 'Posel POS', 'j5.d': 'Bringing simple, reliable point-of-sale to businesses.',
+      'j6.t': "What's next", 'j6.d': 'Keep building, keep learning — and turn the next idea into reality.',
       'contact.label': 'Contact', 'contact.title': "Have an idea? Let's talk.",
       'contact.lead': 'Open to collaborations, partnerships and conversations about building the future.',
       'footer.rights': 'All rights reserved.', 'footer.top': 'Back to top ↑'
@@ -48,6 +50,7 @@
       'projects.label': 'โปรเจกต์', 'projects.title': 'สิ่งที่ผมกำลังสร้าง',
       'p1.tag': 'แบรนด์หลักและสตูดิโอสร้างธุรกิจ', 'p1.desc': 'รากฐานของทุกสิ่งที่ผมสร้าง — แบรนด์และสตูดิโอที่มุ่งเปลี่ยนไอเดียให้เป็นผลิตภัณฑ์คุณภาพ',
       'p2.tag': 'ผลิตภัณฑ์ดิจิทัล', 'p2.desc': 'ผลิตภัณฑ์ยุคใหม่ที่เรียบง่าย รวดเร็ว และน่าใช้ สร้างขึ้นด้วยความใส่ใจในประสบการณ์ผู้ใช้',
+      'p4.tag': 'ระบบขายหน้าร้าน (POS)', 'p4.desc': 'ระบบขายหน้าร้านที่ทำให้การขายรวดเร็วและง่าย ตั้งแต่หน้าเคาน์เตอร์ไปจนถึงรายงานประจำวัน',
       'p3.tag': 'เครื่องมือสำหรับร้านค้า', 'p3.desc': 'ฝั่งร้านค้าของ Zoky — เครื่องมือเรียบง่ายที่ช่วยให้ธุรกิจเข้าถึงลูกค้าและดำเนินงานได้ราบรื่น',
       'vision.label': 'วิสัยทัศน์', 'vision.quote': 'โลกที่ทุกคนที่มีไอเดียมีเครื่องมือที่จะทำให้มันเป็นจริงได้',
       'v1.t': 'ความเรียบง่าย', 'v1.d': 'ตัดสิ่งที่ไม่จำเป็นออก ผลิตภัณฑ์ที่ดีที่สุดให้ความรู้สึกเป็นธรรมชาติ',
@@ -58,15 +61,16 @@
       'j2.t': 'ก่อตั้ง Norswor', 'j2.d': 'สร้างแบรนด์และสตูดิโอเพื่อรวมธุรกิจต่าง ๆ ไว้ภายใต้วิสัยทัศน์เดียว',
       'j3.t': 'Zoky', 'j3.d': 'ส่งมอบผลิตภัณฑ์ที่ให้ความสำคัญกับประสบการณ์ที่เรียบง่ายและน่าประทับใจ',
       'j4.t': 'Zoky Merchant', 'j4.d': 'ขยาย Zoky สู่ร้านค้า ด้วยเครื่องมือที่สร้างเพื่อธุรกิจของพวกเขา',
-      'j5.t': 'ก้าวต่อไป', 'j5.d': 'สร้างต่อ เรียนรู้ต่อ — และทำให้ไอเดียถัดไปเป็นจริง',
+      'j5.t': 'Posel POS', 'j5.d': 'นำระบบขายหน้าร้านที่เรียบง่ายและเชื่อถือได้สู่ธุรกิจ',
+      'j6.t': 'ก้าวต่อไป', 'j6.d': 'สร้างต่อ เรียนรู้ต่อ — และทำให้ไอเดียถัดไปเป็นจริง',
       'contact.label': 'ติดต่อ', 'contact.title': 'มีไอเดียไหม? มาคุยกัน',
       'contact.lead': 'เปิดรับความร่วมมือ พันธมิตร และบทสนทนาเกี่ยวกับการสร้างอนาคตร่วมกัน',
       'footer.rights': 'สงวนลิขสิทธิ์', 'footer.top': 'กลับขึ้นด้านบน ↑'
     }
   };
   var meta = {
-    en: ['Warren Norswor — Technology Entrepreneur & Founder of Norswor', 'Warren Norswor is a technology entrepreneur, innovator, and founder of Norswor. Ideas become reality — explore Norswor, Zoky and Zoky Merchant.'],
-    th: ['Warren Norswor — ผู้ประกอบการด้านเทคโนโลยีและผู้ก่อตั้ง Norswor', 'Warren Norswor ผู้ประกอบการด้านเทคโนโลยี นักสร้างสรรค์นวัตกรรม และผู้ก่อตั้ง Norswor ไอเดียกลายเป็นจริง — พบกับ Norswor, Zoky และ Zoky Merchant']
+    en: ['Warren Norswor — Technology Entrepreneur & Founder of Norswor', 'Warren Norswor is a technology entrepreneur, innovator, and founder of Norswor. Ideas become reality — explore Norswor, Zoky, Zoky Merchant and Posel POS.'],
+    th: ['Warren Norswor — ผู้ประกอบการด้านเทคโนโลยีและผู้ก่อตั้ง Norswor', 'Warren Norswor ผู้ประกอบการด้านเทคโนโลยี นักสร้างสรรค์นวัตกรรม และผู้ก่อตั้ง Norswor ไอเดียกลายเป็นจริง — พบกับ Norswor, Zoky, Zoky Merchant และ Posel POS']
   };
   var langBtns = document.querySelectorAll('[data-lang]');
 
