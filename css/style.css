@@ -104,6 +104,7 @@ html[lang=th] .quote{line-height:1.5;max-width:24ch;letter-spacing:0}
 .dot{position:absolute;left:calc(-2.5rem - 6px);top:.55rem;width:11px;height:11px;border-radius:50%;background:#000;border:2px solid var(--blue2)}
 .dot.now{background:var(--blue);box-shadow:0 0 0 6px rgba(77,141,255,.2);animation:pulse 2.4s infinite}
 @keyframes pulse{50%{box-shadow:0 0 0 12px rgba(77,141,255,0)}}
+.yr{display:block;color:var(--blue2);font-size:.78rem;letter-spacing:.2em;font-weight:500;margin-bottom:.15rem}
 .timeline h3{font-size:1.35rem;font-weight:600}
 .timeline p{color:var(--mut);margin-top:.2rem}
 
